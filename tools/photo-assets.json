@@ -7280,6 +7280,66 @@
    "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c3/c35d287c5c0f34a381aaa334005573ce0c43c06d28bff87fc547d441e31ce189.jpg",
    "web_sha256": "c35d287c5c0f34a381aaa334005573ce0c43c06d28bff87fc547d441e31ce189",
    "web_bytes": 453007
+  },
+  {
+   "source": "group/edmonsond.jpg",
+   "route": "group/edmonsond.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/5d/5d4705c901671930aae6fa58e92b1a45b6712b6d0cb81bff7bb05e1d1a3f6335.jpg",
+   "sha256": "5d4705c901671930aae6fa58e92b1a45b6712b6d0cb81bff7bb05e1d1a3f6335",
+   "bytes": 952839,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d0/d087ca9531837cbebda1e3004110dbd10cd2383c201a193d596b70f680119dda.jpg",
+   "web_sha256": "d087ca9531837cbebda1e3004110dbd10cd2383c201a193d596b70f680119dda",
+   "web_bytes": 132654
+  },
+  {
+   "source": "group/fragoso-argelia.jpg",
+   "route": "group/fragoso-argelia.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/33/33623db56ff339b9cfb1cacb955fa9c25c6fa07b2286951cde3edc7b819b642f.jpg",
+   "sha256": "33623db56ff339b9cfb1cacb955fa9c25c6fa07b2286951cde3edc7b819b642f",
+   "bytes": 6145369,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/4c/4cebdc1a4bb8c8d609987be32d2cfeb3a3393d6f974244e7ffe700d2a09a9c5c.jpg",
+   "web_sha256": "4cebdc1a4bb8c8d609987be32d2cfeb3a3393d6f974244e7ffe700d2a09a9c5c",
+   "web_bytes": 516808
+  },
+  {
+   "source": "group/kai.jpg",
+   "route": "group/kai.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9f/9fa91e8f7a743be80dc4c62b254c287c7cbc8f7b53eecaeb993fbd171d7d034e.jpg",
+   "sha256": "9fa91e8f7a743be80dc4c62b254c287c7cbc8f7b53eecaeb993fbd171d7d034e",
+   "bytes": 1493419,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e5/e5f32cf86eb6539f4bd30367f579e2f5788528674a940c6f392d4140d8222b86.jpg",
+   "web_sha256": "e5f32cf86eb6539f4bd30367f579e2f5788528674a940c6f392d4140d8222b86",
+   "web_bytes": 626384
+  },
+  {
+   "source": "group/lang.jpg",
+   "route": "group/lang.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/05/054242cd38ef1d824a04f420f3c5ea7b403a72382da1cde2c10fe9be3410241a.jpg",
+   "sha256": "054242cd38ef1d824a04f420f3c5ea7b403a72382da1cde2c10fe9be3410241a",
+   "bytes": 572217,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/32/323d3d1f5eb9084a705f0de2b09c2674dcf1f06319891bd0970702a39af5df50.jpg",
+   "web_sha256": "323d3d1f5eb9084a705f0de2b09c2674dcf1f06319891bd0970702a39af5df50",
+   "web_bytes": 258058
+  },
+  {
+   "source": "group/reid-miranda.jpg",
+   "route": "group/reid-miranda.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/fd/fd51719e9852375a7cdca6af454e3382e0849f838846331c744947570a965a49.jpg",
+   "sha256": "fd51719e9852375a7cdca6af454e3382e0849f838846331c744947570a965a49",
+   "bytes": 31629,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/fd/fd51719e9852375a7cdca6af454e3382e0849f838846331c744947570a965a49.jpg",
+   "web_sha256": "fd51719e9852375a7cdca6af454e3382e0849f838846331c744947570a965a49",
+   "web_bytes": 31629
+  },
+  {
+   "source": "group/vanwieren.jpg",
+   "route": "group/vanwieren.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/80/8002594132eadf7e30705e9234f1bf3c15cbdea58b634b22096b68c154878496.jpg",
+   "sha256": "8002594132eadf7e30705e9234f1bf3c15cbdea58b634b22096b68c154878496",
+   "bytes": 4113734,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/0f/0f0204c4fcb07c3ec2541d30535f2e80e877e4c1de4d301ad4f2f73fe2d55608.jpg",
+   "web_sha256": "0f0204c4fcb07c3ec2541d30535f2e80e877e4c1de4d301ad4f2f73fe2d55608",
+   "web_bytes": 567985
   }
  ]
 }
