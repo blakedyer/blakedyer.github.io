@@ -26,6 +26,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Restore verified photo build inputs
+        run: python3 tools/photo_assets.py hydrate
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
@@ -36,10 +39,16 @@ jobs:
           node --check gallery-data.js
           node --check theme.js
 
+      - name: Route public photographs to Backblaze
+        run: |
+          mkdir -p "$RUNNER_TEMP/b2-site"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/b2-site"
+          python3 tools/photo_assets.py publish "$RUNNER_TEMP/b2-site"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: ${{ runner.temp }}/b2-site
 
       - name: Deploy to GitHub Pages
         id: deployment
