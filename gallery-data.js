@@ -1,6 +1,19 @@
 window.EARTH_HISTORY_GALLERIES = {
   "albums": [
     {
+      "slug": "yucatan",
+      "anchor": "yucatan",
+      "title": "Yucat\u00e1n",
+      "count": 12,
+      "meta": "November\u2013December 2026 \u00b7 12 photos",
+      "link": "yucatan.html",
+      "image": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/01/20261201-163436-5fc289aa119c-98885a7567ac.jpg",
+      "summary": "Fossil reefs, living corals and sea-level surveys along Mexico\u2019s Caribbean coast.",
+      "featured": true,
+      "projectUrl": "https://blakedyer.github.io/yucatan_2026/",
+      "projectLabel": "Yucat\u00e1n field portal"
+    },
+    {
       "slug": "cook-islands",
       "anchor": "cook-islands",
       "title": "Cook Islands",
@@ -125,6 +138,121 @@ window.EARTH_HISTORY_GALLERIES = {
     }
   ],
   "galleries": {
+    "yucatan": {
+      "title": "Yucat\u00e1n 2026",
+      "summary": "Reefs and sea level on Mexico\u2019s Caribbean coast \u00b7 November\u2013December 2026",
+      "heroImage": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/5fc289aa119c1a3458f71e0419d21ecabd6ca46d9f2b6c86a4003e02a99bdb75/15840f7aa6a39b3b4bfdb63dafb6eec22c6ab4534e3329df5c1023aeade9933d.webp",
+      "photos": [
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/12/01/20261201-163436-5fc289aa119c-98885a7567ac.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/5fc289aa119c1a3458f71e0419d21ecabd6ca46d9f2b6c86a4003e02a99bdb75/15840f7aa6a39b3b4bfdb63dafb6eec22c6ab4534e3329df5c1023aeade9933d.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/01/20261201-163436-5fc289aa119c-98885a7567ac.jpg",
+          "caption": "Sand channels branch across the seabed off Paamul.",
+          "alt": "From 120 m above launch, pale channels branch across the darker seabed off a notch in the limestone shore.",
+          "photoUid": "sha256:5fc289aa119c1a3458f71e0419d21ecabd6ca46d9f2b6c86a4003e02a99bdb75",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-12-01/#entry-aaaad0885d87f6962f920484"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/11/27/20261127-125642-edfeb464f9b0-e2d3a34532fe.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/edfeb464f9b08bff645109b2ed69ece700b974474c3f74143be3f153c57b5496/77431bb99d7f9cdd1411213c65c1c8d95f4355db8283ffc60d3ca17a55c0ad00.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/11/27/20261127-125642-edfeb464f9b0-e2d3a34532fe.jpg",
+          "caption": "Punta Herradura separates two coves on the Costa Maya.",
+          "alt": "Punta Herradura projects from the vegetated coast between two coves. Patches of low vegetation dot the exposed limestone point, while white water traces the low ledges on both sides.",
+          "photoUid": "sha256:edfeb464f9b08bff645109b2ed69ece700b974474c3f74143be3f153c57b5496",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-11-27/#entry-f2485004fa16afdb2b0385c5"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/11/27/20261127-153922-0363c672e4c3-9976c4ae10a7.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/0363c672e4c3f2d48e7b927c41c6bd4bc1969c6acdda6d11ac78d3c3c4fbb72f/5b1ecca579fec63a8bad72c6f060df09b6da06dc5d93584e3a3366bb14e02b2a.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/11/27/20261127-153922-0363c672e4c3-9976c4ae10a7.jpg",
+          "caption": "Surveying coral sample sites north of Xcalak.",
+          "alt": "At Y102, one field worker steadies a tripod-supported GNSS pole while checking a handheld device; another stands on the jagged limestone platform beside the sea. The team surveyed sample positions Y102A\u2013D along the platform.",
+          "photoUid": "sha256:0363c672e4c3f2d48e7b927c41c6bd4bc1969c6acdda6d11ac78d3c3c4fbb72f",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-11-27/#entry-9a31d4137298c0e07ee4e710"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/11/28/20261128-115403-a7f608ad6693-4b25310149ae.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/a7f608ad6693a95fc8a1f73edbbd6e6cc3721f4ec86051e99db5fa340f7ca429/a99afe16e863234f2131bdbe620911e2520b47cb6cebc8cae5bf4d67464a529b.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/11/28/20261128-115403-a7f608ad6693-4b25310149ae.jpg",
+          "caption": "Dark pools dot the fossil reef platform at Pulticub.",
+          "alt": "At Pulticub (Y103), a broad, low fossil reef platform follows the shoreline between dense coastal vegetation and breaking surf. Pale rock and dark pools form irregular patches across the platform, while an access track reaches a clearing behind it.",
+          "photoUid": "sha256:a7f608ad6693a95fc8a1f73edbbd6e6cc3721f4ec86051e99db5fa340f7ca429",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-11-28/#entry-e7e5bf712d438130593f61ef"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/11/28/20261128-133228-810b266b8abd-2684028ab7bd.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/810b266b8abd087bfa471aafd055695ae97eb0775f6c719fa840fa7176856d9b/37ea554a99e6dd5331ab58b9adb3284e1c614b629521fae9ea6cfc00ab7937d9.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/11/28/20261128-133228-810b266b8abd-2684028ab7bd.jpg",
+          "caption": "Examining exposed coral skeletons south of Mahahual.",
+          "alt": "Two team members examine the pitted limestone of the fossil reef platform at Y104, south of Mahahual; one bends over holding a hammer. Rounded patches of fine skeletal texture, larger cavities and shallow pools break up the rock. A third team member walks farther across the outcrop, with coastal vegetation and the cruise terminal pier in the background.",
+          "photoUid": "sha256:810b266b8abd087bfa471aafd055695ae97eb0775f6c719fa840fa7176856d9b",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-11-28/#entry-fa285169393436b0938ae51a"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/11/30/20261130-102116-78a6c89ff25a-0316d881cb75.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/78a6c89ff25a41f7f1940f56a081842edc85638466ce373afa3a47fd5bfbfb74/f3f52dbdef30ee4c39c21fc146d7b6114b7eeb776142d7e8ba1e1e640a55e451.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/11/30/20261130-102116-78a6c89ff25a-0316d881cb75.jpg",
+          "caption": "Tracing a dark band in the wall of the inland quarry at Paamul.",
+          "alt": "Two team members stand on angular blocks at the foot of the fresh inland quarry wall, each with a hand on a dark, uneven band beneath a pale limestone ledge. From the blocks they can follow individual beds and fossil patches at eye level. Two others stand lower on the rubble slope.",
+          "photoUid": "sha256:78a6c89ff25a41f7f1940f56a081842edc85638466ce373afa3a47fd5bfbfb74",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-11-30/#entry-0c9fa61ec604a03b48c1c6b2"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/11/30/20261130-145527-951b05187fd1-25e84bfdc6df.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/951b05187fd19f0b2eb1b28167a062bd9d1e4341640a3b2c57b265e0ce100a65/c0d17115a4760dadf66ba36a8cad96dab05d71d8144ebc7011ff9229becee94b.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/11/30/20261130-145527-951b05187fd1-25e84bfdc6df.jpg",
+          "caption": "Fossil elkhorn coral in the seaward quarry at Paamul. The hammer gives scale.",
+          "alt": "A fossil elkhorn coral (Acropora palmata) branches upward from a thick stump in the pale limestone, suggesting the colony grew in place. A broad, dark arm rises toward the upper right above the rock hammer, which gives the scale. A second arm on the left extends upward another 30\u201340 cm. Moss picks out the texture of the corallites on the dark surface. Below the colony, small dark circular sections lie among blade-like fragments that resemble broken elkhorn branches.",
+          "photoUid": "sha256:951b05187fd19f0b2eb1b28167a062bd9d1e4341640a3b2c57b265e0ce100a65",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-11-30/#entry-d2299f2787c7a8e1da1189b5"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/12/02/20261202-053828-ba22e7deec0f-915b1751380d.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/ba22e7deec0f289d563aebb2d2ad86843c368e3fa5f0eb2361a17254aa35991a/74aff1286fa916170d3a61816e93f7d17c55193d5ae1f4db5f30111c54e6c820.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/02/20261202-053828-ba22e7deec0f-915b1751380d.jpg",
+          "caption": "Living elkhorn coral spreads its broad branches off Paamul.",
+          "alt": "A living elkhorn coral spreads broad, flattened brown branches from a stout base, with several branches forking and turning upward. Sea fans rise from the rocky seabed around it. The colony shows the same growth form as the fossil elkhorn thicket on shore.",
+          "photoUid": "sha256:ba22e7deec0f289d563aebb2d2ad86843c368e3fa5f0eb2361a17254aa35991a",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-12-01/#entry-9e7aac1593ad2ca697816e23"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/12/04/20261204-110801-2f1e28eba1db-14d82b6aa83f.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/2f1e28eba1dba73fdd629dcac53e2dcfc7cbbaad96e9ff1e9a8012bac690c09c/b1eef10c98f20f6e085ece095a54642bbdfac1edeb5dd651fe0f3a5e3c5a44d1.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/04/20261204-110801-2f1e28eba1db-14d82b6aa83f.jpg",
+          "caption": "The team surveyed this cave pool as a water-level reference for the Cozumel quarry.",
+          "alt": "Clear green water extends into shadow beneath a mottled limestone overhang in the Cozumel quarry cave. Uneven rock ledges show through the still water, which reflects blue sky in the foreground. The team surveyed the pool\u2019s level as a local reference for comparison with coastal measurements. Whether the pool responds to the tide remains uncertain.",
+          "photoUid": "sha256:2f1e28eba1dba73fdd629dcac53e2dcfc7cbbaad96e9ff1e9a8012bac690c09c",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-12-04/#entry-d562381817c20a962172de6c"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/12/04/20261204-145053-0d11de0d0862-58737ea39b34.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/0d11de0d08628ff14c871b6a2e158c64cc5fc108d7a69fd61ef294acab7a18c2/d87257cd555f6c8ad3d6cdfe988a6464f725a47cfa143db5014bdafbb4d07c24.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/04/20261204-145053-0d11de0d0862-58737ea39b34.jpg",
+          "caption": "Fine ribs trace the folds of a fossil brain coral on Cozumel\u2019s east coast.",
+          "alt": "Dark grooves on the second of two nearby fossil brain corals on Cozumel\u2019s east coast double back in tight, rounded bends. Short, sharply defined pale ribs fan around the bends. The coin at the left edge gives scale. In the field, the grooves appeared to turn back more often and the ridges looked thicker than on the neighboring colony. These differences may reflect skeletal form, weathering, or both.",
+          "photoUid": "sha256:0d11de0d08628ff14c871b6a2e158c64cc5fc108d7a69fd61ef294acab7a18c2",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-12-04/#entry-6e2f54618f06b0660980c38e"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/12/05/20261205-140107-01df5cb3a07e-6f4ea73365b2.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/01df5cb3a07ee0e4aedafd3375fbe7ca1413a1e85fc499a7c3716a9c251116bf/fdf24b6e46b47e7be981b65329dcf10dfb3e4ae028d42fcf3ccb55d999efac1b.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/05/20261205-140107-01df5cb3a07e-6f4ea73365b2.jpg",
+          "caption": "White breakers mark the edge of a fossil reef shelf on Cozumel.",
+          "alt": "White breakers wash over the seaward edge of the low, pale limestone shelf at Y110 on Cozumel\u2019s east coast. Small pockets of sand interrupt the shelf\u2019s landward edge. Two roads curve along the shore between the shelf and dense forest, separated from each other by a narrow strip of vegetation.",
+          "photoUid": "sha256:01df5cb3a07ee0e4aedafd3375fbe7ca1413a1e85fc499a7c3716a9c251116bf",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-12-05/#entry-468c80d5e305c462157f44ba"
+        },
+        {
+          "src": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/full/2026/12/07/20261207-155159-917e2f0ae1dc-14dad8fb671f.jpg",
+          "display": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/reviewed/yucatan-2026/917e2f0ae1dc5f0026e6e25f97f246b14020dbc249e50336339af9d74180dea1/1cc5d462351915b9aedb4d8d2cd46d7230a562ba1ab773d498c449b444485a19.webp",
+          "thumb": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2026/12/07/20261207-155159-917e2f0ae1dc-14dad8fb671f.jpg",
+          "caption": "A wave wraps around a fractured slab of limestone north of Paamul.",
+          "alt": "A wave wraps around a projecting slab. Fractures cut across the exposed rock behind it.",
+          "photoUid": "sha256:917e2f0ae1dc5f0026e6e25f97f246b14020dbc249e50336339af9d74180dea1",
+          "fieldEntry": "https://blakedyer.github.io/field_atlas/campaigns/yucatan-2026/2026-12-07/#entry-b6b7b75310e0d001f997f3d4"
+        }
+      ]
+    },
     "hawaii": {
       "slug": "hawaii",
       "title": "Hawaii",

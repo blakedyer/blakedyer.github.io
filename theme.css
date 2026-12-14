@@ -1339,17 +1339,22 @@ button:focus-visible,
   text-transform: uppercase;
 }
 
+.field-resource[id],
+.album-card[id] {
+  scroll-margin-top: calc(var(--nav-height) + 1.25rem);
+}
+
 .field-resource-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem 3rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
 }
 
 .field-resource {
   display: grid;
-  grid-template-columns: 8rem minmax(0, 1fr);
+  grid-template-columns: clamp(5rem, 7vw, 7rem) minmax(0, 1fr);
   align-items: start;
-  gap: 1.25rem;
+  gap: 1rem;
 }
 
 .field-resource__visual {
@@ -1393,7 +1398,14 @@ button:focus-visible,
   color: var(--muted);
 }
 
-.field-resource__related {
+.album-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+}
+
+.field-resource__copy .field-resource__related,
+.field-resource__related .text-link {
   font-size: 0.84rem;
 }
 
@@ -2213,7 +2225,8 @@ button:focus-visible,
   }
 }
 
-/* Keep album text readable over the brighter waves in the Totiko photograph. */
+/* Keep album titles legible over sunlit water. */
+body[data-gallery="yucatan"] .hero::before,
 body[data-gallery="cook-islands"] .hero::before {
   background-color: rgba(12, 18, 17, 0.12);
 }
